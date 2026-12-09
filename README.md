@@ -1,2 +1,3 @@
-# chama-plantas-c98fa8
-Centro de jardinagem em Vila Curuçá, Santo André - site oficial
+# Chama Plantas®
+
+Site gerado com dados publicos do Google Maps. Layout: Comércio local.
